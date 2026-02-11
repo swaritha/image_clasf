@@ -135,6 +135,6 @@ Code quality checks
 
 Manual review
 
-Author: Sai Kiran Ramayanam
+Author: Swaritha yelamanchili
 Dataset: Caltech-101
 Tech Stack: PyTorch, FastAPI, Docker
